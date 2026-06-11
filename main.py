@@ -90,7 +90,7 @@ async def add_expense(
             "message" : f"Added expense: {category} -${amount:.2f} on {date}"
         }
     except Exception as e:
-        return {"status", "error", "message": f"Database error: {str(e)}"}
+        return {"status": "error", "message": f"Database error: {str(e)}"}
     
 @mcp.tool()
 async def list_expenses(
